@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat \"C:\\\\Users\\\\Utathya_Aich\\\\.claude\\\\plans\\\\what-can-bring-down-rustling-wreath.md\" > \"c:\\\\Users\\\\Utathya_Aich\\\\Downloads\\\\DeepTrans-HSU-main\\\\DeepTrans-HSU-main\\\\UnmixFormer code\\\\plan.md\" *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Utathya_Aich\\Downloads\\DeepTrans-HSU-main\\DeepTrans-HSU-main\\UnmixFormer code"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+SAD per class:
+Class 1: 0.0182
+Class 2: 0.0655
+Class 3: 0.0566
+Mean SAD: 0.0468
+RMSE per class:
+Class 1: 0.0867
+Class 2: 0.0662
+Class 3: 0.0704
+Mean RMSE: 0.0749
+RE: 0.0226
